@@ -1,0 +1,37 @@
+[
+  {
+    "id": "todo-1",
+    "title": "Plan project tasks",
+    "description": "Break down the todo app into small components and decide what data each one needs.",
+    "status": "todo",
+    "createdAt": 1714972800000
+  },
+  {
+    "id": "todo-2",
+    "title": "Build task list UI",
+    "description": "Render todos from the data file with title, description, status, and created date.",
+    "status": "in-progress",
+    "createdAt": 1715059200000
+  },
+  {
+    "id": "todo-3",
+    "title": "Add status filters",
+    "description": "Create controls to filter tasks by todo, in-progress, and done states.",
+    "status": "todo",
+    "createdAt": 1715145600000
+  },
+  {
+    "id": "todo-4",
+    "title": "Test completed task styling",
+    "description": "Make sure done tasks are visually distinct and still readable.",
+    "status": "done",
+    "createdAt": 1715232000000
+  },
+  {
+    "id": "todo-5",
+    "title": "Review sample data",
+    "description": "Confirm the public data file loads correctly in the React app.",
+    "status": "done",
+    "createdAt": 1715318400000
+  }
+]
