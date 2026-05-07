@@ -6,9 +6,9 @@
 
 .app {
   padding: 10px;
-  margin: 20px;
   border: 1px solid rgb(212, 211, 211);
   border-radius: 10px;
+  height: 100dvh;
 }
 
 .header {
@@ -27,4 +27,84 @@
   color: grey;
   font-size: 20px;
   margin-top: 5px;
+}
+
+/* panel */
+
+.panel_container {
+  display: grid;
+  grid-template-columns: auto auto;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-element {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.todo {
+  color: red;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+.in-progress {
+  color: yellow;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+.done {
+  color: green;
+  text-transform: uppercase;
+  font-weight: 800;
+  opacity: 0.5;
+}
+
+.form-element input,
+.form-element textarea,
+.form-element select {
+  height: 33px;
+  border: 1px solid grey;
+  border-radius: 10px;
+  padding: 7px 5px;
+  background-color: rgb(243, 242, 242);
+}
+
+.task-form {
+  border: 1px solid rgb(170, 161, 161);
+  padding: 15px;
+}
+
+.task-form h3 {
+  font-size: 23px;
+  color: #6e4ded;
+  margin-bottom: 20px;
+}
+
+.task-form label {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+
+.task {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.light {
+  background-color: white;
+  color: black;
+}
+
+.dark {
+  background-color: black;
+  color: white;
 }
